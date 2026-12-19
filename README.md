@@ -1,13 +1,13 @@
 # Maki Dice (Linux)
 
-**A fast, clean, ad-free dice roller for tabletop role-playing games — 100% free, open source, and private.**
+**A fast, clean, ad-free dice roller for tabletop role-playing games. It is 100% free, open source, and private.**
 
 [![Snap Store](https://img.shields.io/badge/Snap%20Store-makidice-82BEA0.svg)](https://snapcraft.io/makidice)
 [![Try Web App](https://img.shields.io/badge/Web%20App-Try%20Now-F05C22.svg)](https://andrewmichaelpowell.github.io/makidice-web/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Privacy: Zero Data Collection](https://img.shields.io/badge/Privacy-Zero%20Data%20Collection-brightgreen.svg)](PRIVACY)
 
-Maki Dice gets you from click to roll with zero clutter—no ads, no subscriptions, no slow 3D animations, and no sign-in required. Built with Flutter for Linux desktops.
+Maki Dice gets you from click to roll with zero clutter. There are no ads, no subscriptions, no slow 3D animations, and no sign-in required. Built with Flutter for Linux desktops.
 
 <p align="center">
   <img src="Resources/Screenshot1.png" alt="Maki Dice Linux Polyhedral & Custom Roller" width="280" />
@@ -19,7 +19,7 @@ Maki Dice gets you from click to roll with zero clutter—no ads, no subscriptio
 
 - **One-Tap Polyhedral Dice:** Instantly roll standard `d4`, `d6`, `d8`, `d10`, `d12`, `d20`, and `d100` dice.
 - **Custom Roll Calculator:** Enter any custom combination (such as `3d6`, `8d8`, or `2d20`) with the built-in number pad.
-- **D10 Dice & Difficulty Mode:** Dedicated mode for tabletop RPGs that use D10 dice pools and difficulty targets (such as World of Darkness / Storyteller systems)—enter your dice pool and difficulty to count successes immediately.
+- **D10 Dice & Difficulty Mode:** Dedicated mode for tabletop RPGs that use D10 dice pools and difficulty targets (such as World of Darkness / Storyteller systems). Enter your dice pool and difficulty to count successes immediately.
 - **Clean Linux Desktop App:** Fast, responsive UI packaged with strict confinement on the Snap Store.
 
 ## Install
