@@ -3,6 +3,7 @@
 
 import 'dart:math';
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 import '../theme.dart';
 import '../widgets/dice_button.dart';
 
@@ -125,6 +126,7 @@ class _MainViewState extends State<MainView> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final secondaryBg = secondaryBackgroundOf(context);
     final labelColor = labelColorOf(context);
 
@@ -136,9 +138,10 @@ class _MainViewState extends State<MainView> {
             children: [
               const Spacer(),
               Align(
-                alignment: Alignment.centerRight,
+                alignment: AlignmentDirectional.centerEnd,
                 child: Text(
                   _resultString,
+                  textDirection: TextDirection.ltr,
                   style: TextStyle(fontSize: 34, color: labelColor),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -159,9 +162,9 @@ class _MainViewState extends State<MainView> {
                       Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: '1d20', tint: secondaryBg, contentColor: labelColor, onPressed: () => _quickRoll(20)))),
                     ]),
                     Row(children: [
-                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: 'Clear', tint: AppColors.orange, onPressed: _clear))),
+                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: l10n.clear, tint: AppColors.orange, onPressed: _clear))),
                       Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: '1d100', tint: secondaryBg, contentColor: labelColor, onPressed: () => _quickRoll(100)))),
-                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: 'Roll', tint: AppColors.orange, onPressed: _roll))),
+                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: l10n.roll, tint: AppColors.orange, onPressed: _roll))),
                     ]),
                   ],
                 ),
@@ -188,7 +191,7 @@ class _MainViewState extends State<MainView> {
                     Row(children: [
                       Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: 'd', tint: AppColors.orange, onPressed: _pressD))),
                       Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: '0', tint: secondaryBg, contentColor: labelColor, onPressed: _zero))),
-                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: 'Delete', icon: Icons.backspace_outlined, tint: AppColors.orange, onPressed: _backspace))),
+                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: l10n.delete, icon: Icons.backspace_outlined, tint: AppColors.orange, onPressed: _backspace))),
                     ]),
                   ],
                 ),

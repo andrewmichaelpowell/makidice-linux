@@ -32,10 +32,10 @@ class PageChooser extends StatelessWidget {
         height: _itemHeight,
         child: Stack(
           children: [
-            AnimatedPositioned(
+            AnimatedPositionedDirectional(
               duration: const Duration(milliseconds: 250),
               curve: Curves.easeOutCubic,
-              left: _itemWidth * selectedIndex,
+              start: _itemWidth * selectedIndex,
               top: 0,
               width: _itemWidth,
               height: _itemHeight,
@@ -103,7 +103,7 @@ class SegmentChooser extends StatelessWidget {
           AnimatedAlign(
             duration: const Duration(milliseconds: 250),
             curve: Curves.easeOutCubic,
-            alignment: Alignment(
+            alignment: AlignmentDirectional(
               labels.length == 1 ? 0 : -1 + 2 * selectedIndex / (labels.length - 1),
               0,
             ),

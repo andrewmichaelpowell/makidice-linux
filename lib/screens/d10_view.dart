@@ -3,6 +3,7 @@
 
 import 'dart:math';
 import 'package:flutter/material.dart';
+import '../l10n/app_localizations.dart';
 import '../theme.dart';
 import '../widgets/choosers.dart';
 import '../widgets/dice_button.dart';
@@ -77,7 +78,7 @@ Widget _labelRow(String name, String value) {
       Expanded(
         child: FittedBox(
           fit: BoxFit.scaleDown,
-          alignment: Alignment.centerLeft,
+          alignment: AlignmentDirectional.centerStart,
           child: Text(
             name,
             style: TextStyle(
@@ -90,9 +91,10 @@ Widget _labelRow(String name, String value) {
       ),
       Expanded(
         child: Align(
-          alignment: Alignment.centerRight,
+          alignment: AlignmentDirectional.centerEnd,
           child: Text(
             value,
+            textDirection: TextDirection.ltr,
             style: TextStyle(fontSize: 34, height: lineHeight, color: labelColor),
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
@@ -105,6 +107,7 @@ Widget _labelRow(String name, String value) {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final secondaryBg = secondaryBackgroundOf(context);
     final labelColor = labelColorOf(context);
 
@@ -115,17 +118,17 @@ Widget _labelRow(String name, String value) {
           child: Column(
             children: [
               const Spacer(),
-              _labelRow('Dice', _diceString),
+              _labelRow(l10n.dice, _diceString),
               const SizedBox(height: 4),
-              _labelRow('Difficulty', _difficultyString),
+              _labelRow(l10n.difficulty, _difficultyString),
               const SizedBox(height: 4),
-              _labelRow('Successes', _successesString),
+              _labelRow(l10n.successes, _successesString),
               const SizedBox(height: 32),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 child: SegmentChooser(
                   selectedIndex: _selected - 1,
-                  labels: const ['Dice', 'Difficulty'],
+                  labels: [l10n.dice, l10n.difficulty],
                   onSelect: (index) => setState(() => _selected = index + 1),
                 ),
               ),
@@ -149,9 +152,9 @@ Widget _labelRow(String name, String value) {
                       Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: '9', tint: secondaryBg, contentColor: labelColor, onPressed: () => _addValueToSide(9)))),
                     ]),
                     Row(children: [
-                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: 'Clear', tint: AppColors.orange, onPressed: _clear))),
+                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: l10n.clear, tint: AppColors.orange, onPressed: _clear))),
                       Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: '10', tint: secondaryBg, contentColor: labelColor, onPressed: () => _addValueToSide(10)))),
-                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: 'Roll', tint: AppColors.orange, onPressed: _roll))),
+                      Expanded(child: Padding(padding: const EdgeInsets.all(4), child: DiceButton(label: l10n.roll, tint: AppColors.orange, onPressed: _roll))),
                     ]),
                   ],
                 ),

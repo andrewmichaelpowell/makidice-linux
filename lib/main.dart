@@ -3,7 +3,9 @@
 
 import 'dart:io';
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:window_manager/window_manager.dart';
+import 'l10n/app_localizations.dart';
 import 'theme.dart';
 import 'screens/main_view.dart';
 import 'screens/d10_view.dart';
@@ -42,6 +44,13 @@ class MakiDiceApp extends StatelessWidget {
     return MaterialApp(
       title: 'Maki Dice',
       debugShowCheckedModeBanner: false,
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      supportedLocales: AppLocalizations.supportedLocales,
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
       themeMode: ThemeMode.system,
@@ -62,6 +71,7 @@ class _RootViewState extends State<RootView> {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     final labelColor = labelColorOf(context);
     return Scaffold(
       body: SafeArea(
@@ -79,11 +89,12 @@ class _RootViewState extends State<RootView> {
                 selectedIndex: _selectedTab,
                 onSelect: (index) => setState(() => _selectedTab = index),
                 items: [
-                  ('Calculator', DiceIcon(color: _selectedTab == 0 ? Colors.white : labelColor)),
+                  (l10n.calculator, DiceIcon(color: _selectedTab == 0 ? Colors.white : labelColor)),
                   (
                     'D10',
                     Text(
                       'D10',
+                      textDirection: TextDirection.ltr,
                       style: TextStyle(
                         fontSize: 19,
                         fontWeight: FontWeight.w600,
