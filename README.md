@@ -11,7 +11,6 @@ Maki Dice gets you from click to roll with zero clutter. There are no ads, no su
 
 <p align="center">
   <img src="Resources/Screenshot1.png" alt="Maki Dice Linux Polyhedral & Custom Roller" width="280" />
-  &nbsp;&nbsp;
   <img src="Resources/Screenshot2.png" alt="Maki Dice Linux D10 Dice & Difficulty Mode" width="280" />
 </p>
 
