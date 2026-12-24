@@ -98,14 +98,21 @@ jobs:
           <metadata_license>FSFAP</metadata_license>
           <project_license>GPL-3.0</project_license>
           <name>Maki Dice</name>
-          <summary>Fast, ad-free tabletop RPG dice roller for polyhedral and D10 pool games</summary>
+          <summary>Fast, ad-free RPG dice roller for polyhedral dice, custom rolls &amp; D10 pools.</summary>
           <icon type="stock">makidice</icon>
           <developer id="xyz.andrewmichaelpowell">
             <name translate="no">Andrew Powell</name>
           </developer>
           <description>
-            <p>Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games. Roll standard polyhedral dice (d4, d6, d8, d10, d12, d20, d100) with a single tap, enter custom rolls (such as 3d6 or 8d8) using the built-in number pad, or switch to the D10 Dice &amp; Difficulty mode to calculate successes for dice-pool systems.</p>
-            <p>100% free, open source (GPLv3), with no ads, no accounts, and zero data collection.</p>
+            <p>Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games.</p>
+            <p>Whether you need a quick d20, a custom multi-dice roll, or a D10 dice pool against a target difficulty, Maki Dice gives you an instant result with zero clutter.</p>
+            <ul>
+              <li>One-Tap Polyhedral Dice: Roll standard d4, d6, d8, d10, d12, d20, and d100 dice with a single tap.</li>
+              <li>Custom Roll Calculator: Enter any custom combination (such as 3d6, 8d8, or 2d20) quickly with the built-in number pad.</li>
+              <li>D10 Dice &amp; Difficulty Mode: Dedicated mode for tabletop systems that use D10 dice pools and difficulty targets. Enter your dice and difficulty to calculate successes automatically.</li>
+              <li>Fast &amp; Distraction-Free: Instant rolls with no slow animations, no pop-ups, and no account required.</li>
+            </ul>
+            <p>Maki Dice is 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license.</p>
           </description>
           <launchable type="desktop-id">${APP_ID}.desktop</launchable>
           <url type="homepage">https://github.com/andrewmichaelpowell/makidice-linux</url>
@@ -124,15 +131,19 @@ jobs:
         Vendor: Andrew Powell
         License: GPL-3.0
         Homepage: https://github.com/andrewmichaelpowell/makidice-linux
-        Description: Fast, ad-free tabletop RPG dice roller
-         Maki Dice is a fast, clean, and ad-free dice roller built for tabletop
-         role-playing games. Roll standard polyhedral dice (d4, d6, d8, d10, d12,
-         d20, d100) with a single tap, enter custom rolls (such as 3d6 or 8d8) using
-         the built-in number pad, or switch to the D10 Dice & Difficulty mode to
-         calculate successes for dice-pool systems.
+        Description: Fast, ad-free RPG dice roller for polyhedral dice, custom rolls & D10 pools.
+         Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games.
          .
-         100% free, open source (GPLv3), with no ads, no accounts, and zero data
-         collection.
+         Whether you need a quick d20, a custom multi-dice roll, or a D10 dice pool against a target difficulty, Maki Dice gives you an instant result with zero clutter.
+         .
+         KEY FEATURES
+         - One-Tap Polyhedral Dice: Roll standard d4, d6, d8, d10, d12, d20, and d100 dice with a single tap.
+         - Custom Roll Calculator: Enter any custom combination (such as 3d6, 8d8, or 2d20) quickly with the built-in number pad.
+         - D10 Dice & Difficulty Mode: Dedicated mode for tabletop systems that use D10 dice pools and difficulty targets. Enter your dice and difficulty to calculate successes automatically.
+         - Fast & Distraction-Free: Instant rolls with no slow animations, no pop-ups, and no account required.
+         .
+         PRIVATE, FREE & OPEN SOURCE
+         Maki Dice is 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license.
         EOF
 
         fpm -s dir -t deb \
@@ -151,7 +162,7 @@ jobs:
           --license "GPL-3.0" \
           --category "Games" \
           --url "https://github.com/andrewmichaelpowell/makidice-linux" \
-          --description "Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games. Roll standard polyhedral dice (d4, d6, d8, d10, d12, d20, d100) with a single tap, enter custom rolls (such as 3d6 or 8d8) using the built-in number pad, or switch to the D10 Dice & Difficulty mode to calculate successes for dice-pool systems. 100% free, open source (GPLv3), with no ads, no accounts, and zero data collection." \
+          --description "Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games. Whether you need a quick d20, a custom multi-dice roll, or a D10 dice pool against a target difficulty, Maki Dice gives you an instant result with zero clutter. Roll standard d4, d6, d8, d10, d12, d20, and d100 dice with a single tap, enter custom combinations quickly with the built-in number pad, or calculate successes automatically in D10 Dice & Difficulty Mode. 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license." \
           -C "${STAGE_DIR}" .
 
         cp "${STAGE_DIR}/usr/share/applications/${APP_ID}.desktop" "${FLUTTER_BUNDLE}/"
