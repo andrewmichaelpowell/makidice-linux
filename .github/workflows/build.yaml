@@ -83,7 +83,7 @@ jobs:
         Version=1.5
         Type=Application
         Name=Maki Dice
-        Comment=Dice for role-playing games
+        Comment=Fast, ad-free tabletop RPG dice roller
         Exec=/usr/bin/makidice
         Icon=makidice
         Terminal=false
@@ -98,16 +98,18 @@ jobs:
           <metadata_license>FSFAP</metadata_license>
           <project_license>GPL-3.0</project_license>
           <name>Maki Dice</name>
-          <summary>Dice for role-playing games</summary>
+          <summary>Fast, ad-free tabletop RPG dice roller for polyhedral and D10 pool games</summary>
           <icon type="stock">makidice</icon>
           <developer id="xyz.andrewmichaelpowell">
             <name translate="no">Andrew Powell</name>
           </developer>
           <description>
-            <p>Maki Dice is a fast and easy dice roller for tabletop role-playing games. Roll any of the standard polyhedral dice with a single tap, enter custom rolls using the number pad, or calculate successes for games that use a dice and difficulty system.</p>
+            <p>Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games. Roll standard polyhedral dice (d4, d6, d8, d10, d12, d20, d100) with a single tap, enter custom rolls (such as 3d6 or 8d8) using the built-in number pad, or switch to the D10 Dice &amp; Difficulty mode to calculate successes for dice-pool systems.</p>
+            <p>100% free, open source (GPLv3), with no ads, no accounts, and zero data collection.</p>
           </description>
           <launchable type="desktop-id">${APP_ID}.desktop</launchable>
-          <url type="homepage">https://github.com/andrewmichaelpowell</url>
+          <url type="homepage">https://github.com/andrewmichaelpowell/makidice-linux</url>
+          <url type="bugtracker">https://github.com/andrewmichaelpowell/makidice-linux/issues</url>
           <provides>
             <binary>makidice</binary>
           </provides>
@@ -121,9 +123,16 @@ jobs:
         Maintainer: Andrew Powell
         Vendor: Andrew Powell
         License: GPL-3.0
-        Homepage: https://github.com/andrewmichaelpowell
-        Description: Maki Dice
-         Maki dice is a fast and easy dice roller for tabletop role-playing games. Roll any of the standard polyhedral dice with a single tap, enter custom rolls using the number pad, or calculate successes for games that use a dice and difficulty system.
+        Homepage: https://github.com/andrewmichaelpowell/makidice-linux
+        Description: Fast, ad-free tabletop RPG dice roller
+         Maki Dice is a fast, clean, and ad-free dice roller built for tabletop
+         role-playing games. Roll standard polyhedral dice (d4, d6, d8, d10, d12,
+         d20, d100) with a single tap, enter custom rolls (such as 3d6 or 8d8) using
+         the built-in number pad, or switch to the D10 Dice & Difficulty mode to
+         calculate successes for dice-pool systems.
+         .
+         100% free, open source (GPLv3), with no ads, no accounts, and zero data
+         collection.
         EOF
 
         fpm -s dir -t deb \
@@ -141,8 +150,8 @@ jobs:
           --vendor "Andrew Powell" \
           --license "GPL-3.0" \
           --category "Games" \
-          --url "https://github.com/andrewmichaelpowell" \
-          --description "Maki Dice is a fast and easy dice roller for tabletop role-playing games. Roll any of the standard polyhedral dice with a single tap, enter custom rolls using the number pad, or calculate successes for games that use a dice and difficulty system." \
+          --url "https://github.com/andrewmichaelpowell/makidice-linux" \
+          --description "Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games. Roll standard polyhedral dice (d4, d6, d8, d10, d12, d20, d100) with a single tap, enter custom rolls (such as 3d6 or 8d8) using the built-in number pad, or switch to the D10 Dice & Difficulty mode to calculate successes for dice-pool systems. 100% free, open source (GPLv3), with no ads, no accounts, and zero data collection." \
           -C "${STAGE_DIR}" .
 
         cp "${STAGE_DIR}/usr/share/applications/${APP_ID}.desktop" "${FLUTTER_BUNDLE}/"
