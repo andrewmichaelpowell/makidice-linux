@@ -3,7 +3,7 @@
 
 name: makidice
 title: Maki Dice
-version: '2026.12.26'
+version: '2026.12.28'
 icon: snap/gui/makidice.png
 license: GPL-3.0
 website: https://andrewmichaelpowell.github.io/makidice-web/
