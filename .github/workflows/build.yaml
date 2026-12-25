@@ -83,7 +83,7 @@ jobs:
         Version=1.5
         Type=Application
         Name=Maki Dice
-        Comment=Fast, ad-free tabletop RPG dice roller
+        Comment=Fast, simple tabletop RPG dice roller
         Exec=/usr/bin/makidice
         Icon=makidice
         Terminal=false
@@ -98,7 +98,7 @@ jobs:
           <metadata_license>FSFAP</metadata_license>
           <project_license>GPL-3.0</project_license>
           <name>Maki Dice</name>
-          <summary>Fast, ad-free RPG dice roller for polyhedral dice, custom rolls &amp; D10 pools.</summary>
+          <summary>Fast, simple RPG dice roller for polyhedral dice, custom rolls &amp; D10 pools.</summary>
           <icon type="stock">makidice</icon>
           <developer id="xyz.andrewmichaelpowell">
             <name translate="no">Andrew Powell</name>
@@ -131,7 +131,7 @@ jobs:
         Vendor: Andrew Powell
         License: GPL-3.0
         Homepage: https://github.com/andrewmichaelpowell/makidice-linux
-        Description: Fast, ad-free RPG dice roller for polyhedral dice, custom rolls & D10 pools.
+        Description: Fast, simple RPG dice roller for polyhedral dice, custom rolls & D10 pools.
          Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games.
          .
          Whether you need a quick d20, a custom multi-dice roll, or a D10 dice pool against a target difficulty, Maki Dice gives you an instant result with zero clutter.
@@ -143,7 +143,7 @@ jobs:
          - Fast & Distraction-Free: Instant rolls with no slow animations, no pop-ups, and no account required.
          .
          PRIVATE, FREE & OPEN SOURCE
-         Maki Dice is 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license.
+         - Maki Dice is 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license.
         EOF
 
         fpm -s dir -t deb \

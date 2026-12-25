@@ -3,13 +3,13 @@
 
 name: makidice
 title: Maki Dice
-version: '2026.12.30'
+version: '2026.12.31'
 icon: snap/gui/makidice.png
 license: GPL-3.0
 website: https://andrewmichaelpowell.github.io/makidice-web/
 source-code: https://github.com/andrewmichaelpowell/makidice-linux
 issues: https://github.com/andrewmichaelpowell/makidice-linux/issues
-summary: Fast, ad-free RPG dice roller for polyhedral dice, custom rolls & D10 pools.
+summary: Fast, simple RPG dice roller for polyhedral dice, custom rolls & D10 pools.
 description: |
   Maki Dice is a fast, clean, and ad-free dice roller built for tabletop role-playing games.
 

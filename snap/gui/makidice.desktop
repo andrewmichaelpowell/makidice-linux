@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=Maki Dice
-Comment=Fast, ad-free tabletop RPG dice roller
+Comment=Fast, simple tabletop RPG dice roller
 Exec=makidice
 Icon=${SNAP}/meta/gui/makidice.png
 Terminal=false
