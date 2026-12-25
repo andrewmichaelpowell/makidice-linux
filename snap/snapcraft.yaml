@@ -3,7 +3,7 @@
 
 name: makidice
 title: Maki Dice
-version: '2026.12.28'
+version: '2026.12.30'
 icon: snap/gui/makidice.png
 license: GPL-3.0
 website: https://andrewmichaelpowell.github.io/makidice-web/
@@ -22,7 +22,7 @@ description: |
   - Fast & Distraction-Free: Instant rolls with no slow animations, no pop-ups, and no account required.
 
   PRIVATE, FREE & OPEN SOURCE
-  Maki Dice is 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license.
+  - Maki Dice is 100% free with no ads, no subscriptions, no in-app purchases, and zero data collection. Source code is publicly available under the GPLv3 license.
 
 base: core22
 confinement: strict
